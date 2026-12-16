@@ -99,5 +99,5 @@ been fully re-validated.
 MSc Data Science | Analytics Engineering | Business Intelligence
 
 - [Professional Portfolio](https://thodoan0208.github.io/)
-- [LinkedIn](https://linkedin.com/in/tho-doan-914132197)
+- [LinkedIn](https://www.linkedin.com/in/tracy-doan-65472742b/)
 - [GitHub](https://github.com/thodoan0208)
